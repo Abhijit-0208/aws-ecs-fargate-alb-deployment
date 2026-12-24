@@ -126,17 +126,25 @@ Configured ALB health checks to monitor application availability and verify that
 - Enabled automatic task IP registration and deregistration.
 - Accessed the application through the ALB DNS endpoint.
 
-### 7. Amazon CloudWatch – Logging and Monitoring
+### Amazon CloudWatch – Container Insights
 
-Amazon CloudWatch is used to monitor application infrastructure and collect operational logs and metrics.
+Enabled Amazon CloudWatch Container Insights with enhanced observability for the ECS Cluster.
+
+**Cluster:** `note-app-cluster`
 
 **Monitoring capabilities:**
+- ECS cluster-level performance monitoring.
+- ECS service and task monitoring.
+- Container CPU and memory utilization.
+- Container-level performance visibility.
+- Network and storage performance metrics where supported.
 
-- ECS container logs can be sent to CloudWatch Logs using the `awslogs` log driver.
-- ECS service metrics help monitor running tasks and resource utilization.
-- Application Load Balancer metrics help monitor request count, response time, and target health.
-- CloudWatch Logs can be used to investigate application errors and troubleshoot deployment issues.
-- CloudWatch alarms can be configured to notify administrators when monitoring thresholds are breached.
+**Configuration:**
+- Monitoring service: Amazon CloudWatch
+- Feature: Container Insights with enhanced observability
+- Status: Enabled
+
+**Note:** Container Insights is used for infrastructure and container performance monitoring. Application log collection through CloudWatch Logs is a separate configuration.
 
 **ECS Container Logging Configuration:**
 
