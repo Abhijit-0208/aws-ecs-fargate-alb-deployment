@@ -9,7 +9,7 @@ The objective was to deploy a containerized application without managing EC2 ins
 
 ## Architecture Diagram
 
-![AWS ECS Fargate Architecture](architecture/AWS ECS Fargate Deployment Architecture.png)
+![AWS ECS Fargate Deployment Architecture](architecture/AWS%20ECS%20Fargate%20Deployment%20Architecture.png)
 
 ## Architecture Workflow
 
