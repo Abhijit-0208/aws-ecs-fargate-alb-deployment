@@ -1,4 +1,4 @@
-# aws-ecs-fargate-alb-deployment
+# AWS-ECS-Fargate-ALB-deployment
 # AWS ECS Fargate Deployment with Application Load Balancer
 
 ## Project Overview
